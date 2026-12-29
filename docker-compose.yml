@@ -21,7 +21,3 @@ services:
       - coolify
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.${PROJECT_NAME}-app.rule=Host(`${DOMAIN}`)"
-      - "traefik.http.routers.${PROJECT_NAME}-app.entrypoints=websecure"
-      - "traefik.http.routers.${PROJECT_NAME}-app.tls.certresolver=letsencrypt"
-      - "traefik.http.services.${PROJECT_NAME}-app.loadbalancer.server.port=80"
